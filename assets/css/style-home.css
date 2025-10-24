@@ -1,0 +1,223 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined');
+@import url('https://fonts.googleapis.com/css2?family=Jost:wght@200;300;400;500&display=swap');
+/* Reset beberapa elemen untuk konsistensi */
+/* Global Styles */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f0f0f0;
+    color: #333;
+}
+
+.wrapper {
+    width: 90%;
+    margin: 0 auto;
+}
+
+/* Navigation Styles */
+.main-nav {
+    background-color: #171a21;
+    color: #fff;
+    padding: 10px 0;
+    display: flex;
+    justify-content: space-between;
+}
+
+.main-nav .wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.main-nav .logo {
+    flex-grow: 1;
+}
+
+.main-nav .logo a {
+    color: #fff;
+    font-size: 24px;
+    text-decoration: none;
+    font-family: Jost;
+}
+
+.main-menu {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.left-menu, .right-menu {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.left-menu {
+    flex-grow: 1;
+}
+
+.left-menu li {
+    margin-right: 40px;
+}
+
+.right-menu {
+    justify-content: flex-end;
+}
+
+.right-menu li {
+    margin-right: 20px;
+}
+
+.left-menu li a, .right-menu li a {
+    color: #fff;
+    text-decoration: none;
+}
+
+.left-menu li a:hover, .right-menu li a:hover {
+    text-decoration: underline;
+}
+
+/* Home Section Styles */
+.home-wrapper {
+    text-align: center;
+    padding: 100px 0;
+    background:rgba(0, 0, 0, 0.5)url('background.webp');
+    background-size: cover;
+    background-blend-mode: darken;
+    font-family: Poppins;
+    color: #f9f9f9;
+    /* width: 100%; */
+    /* min-height: 100%; */
+    /* position: relative; */
+}
+
+.home-wrapper .kolom {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.deskripsi {
+    font-size: 24px;
+    font-weight: bold;
+    font-family: Poppins;
+    color: #f9f9f9;
+}
+
+.deskripsi-h2 {
+    font-size: 36px;
+    margin-top: 20px;
+    font-family: Poppins;
+    color: #f9f9f9;
+}
+
+.deskripsi-h3 {
+    font-size: 18px;
+    margin-top: 30px;
+    font-family: Poppins;
+    color: #f9f9f9;
+}
+
+.tmbl-login {
+    background-color: #fff;
+    color: #333;
+    padding: 5px 10px;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+.tmbl-login:hover {
+    background-color: #ccc;
+}
+
+.tmbl-putih {
+    background-color: #fff;
+    color: #333;
+    padding: 5px 10px;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+.tmbl-putih:hover {
+    background-color: #ccc;
+}
+
+/* Featured Products Section Styles */
+.unggulan {
+    background-color: #1b2838;
+    padding: 20px 0;
+}
+
+#featured-products h2 {
+    text-align: center;
+    color: #ffffff;
+    margin-bottom: 30px;
+    font-size: 30px;
+}
+
+.products {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.product {
+    background: #2a475e; 
+    color: #fff; 
+    margin: 10px;
+    border: 1px solid #333;
+    padding: 15px; 
+    width: calc(33.333% - 20px);
+    max-width: 300px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+    transition: transform 0.2s ease-in-out;
+    position: relative;
+}
+
+.product:hover {
+    transform: translateY(-5px);
+}
+
+.product img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 8px; /* Rounded corners for the image */
+    margin-bottom: 10px; /* Spacing between image and content */
+}
+
+.product h3 {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    text-align: center;
+    font-size: 20px;
+    margin-bottom: 8px;
+}
+
+.product p {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 400;
+    text-align: center;
+    font-size: 13px;
+    line-height: 1.4;
+    margin-bottom: 10px;
+}
+
+.product .price {
+    font-size: 18px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+/* Footer Styles */
+footer {
+    background-color: #171a21;
+    color: #fff;
+    text-align: center;
+    padding: 20px 0;
+}
